@@ -6,7 +6,7 @@ In this version, we implement an incremental Structure-from-Motion (SfM) pipelin
 
 To see the full pipeline and reconstruction results in action, check out incremental_sfm(NN).ipynb.
 
-### Result of Recreation
+### Reconstruction Preview
 
 | Input Multi-View Image | Reconstructed 3D Point Cloud |
 | :---: | :---: |
