@@ -1,9 +1,11 @@
-Our main goal is to reconstruct 3D object(in our case, church) from a given set of images.
+### Brief Explanation 
 
-In this version we are going to make a structure from motion model using pretrained neural networks for a detecting keypoints, finding similar pair of images and comparing descriptors of images.
+Our main goal is to reconstruct a 3D object (in our case, a church) from a given set of multi-view images.
 
-If you want to see how model works, open the incremetal_sfm(NN).ipynb 
+In this version, we implement an incremental Structure-from-Motion (SfM) pipeline powered by pretrained neural networks for image retrieval (finding similar image pairs), local keypoint detection, and descriptor matching.
 
-## RESULT OF RECREATION
+To see the full pipeline and reconstruction results in action, check out incremental_sfm(NN).ipynb.
+
+### Result of Recreation
 
 ![Logo2](ALIKED+LightGLUE_result.png)
