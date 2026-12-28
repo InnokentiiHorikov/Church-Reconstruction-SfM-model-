@@ -8,4 +8,6 @@ To see the full pipeline and reconstruction results in action, check out increme
 
 ### Result of Recreation
 
-![Logo2](ALIKED+LightGLUE_result.png)
+| Input Multi-View Image | Reconstructed 3D Point Cloud |
+| :---: | :---: |
+| <img src="images/00001.png" width="380"> | <img src="result.png" width="380"> |
