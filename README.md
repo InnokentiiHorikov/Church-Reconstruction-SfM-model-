@@ -8,6 +8,6 @@ To see the full pipeline and reconstruction results in action, check out increme
 
 ### Reconstruction Preview
 
-| Input Multi-View Image | Reconstructed 3D Point Cloud |
+| Input Multi-View Image | Reconstructed 3D Point Cloud(ALIKED+LightGLUE) |
 | :---: | :---: |
 | <img src="images/00001.png" width="380"> | <img src="ALIKED+LightGLUE_result.png" width="380"> |
